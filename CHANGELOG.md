@@ -4,6 +4,8 @@ What changed for people using the package, per release. Entries before 0.0.6 wer
 
 ## Unreleased
 
+## 0.0.11 — 2026-11-23
+
 - Fixed `On.batch()` and `On.hover()` leaving earlier listeners attached when a later registration fails. Both attempt all cleanups for that call and preserve the setup error, with any rollback errors reported after it in an `AggregateError`.
 
 ## 0.0.10 — 2026-11-19
