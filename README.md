@@ -2,7 +2,8 @@
 
 [![npm](https://badgen.net/npm/v/on-events)](https://www.npmjs.com/package/on-events)
 [![downloads](https://badgen.net/npm/dm/on-events)](https://www.npmjs.com/package/on-events)
-[![license](https://badgen.net/static/license/AGPL-3.0%20%2B%20terms/blue)](https://github.com/iWhatty/on-events/blob/main/LICENSE)
+[![bundle size](https://deno.bundlejs.com/?q=on-events&badge)](https://bundlejs.com/?q=on-events)
+[![license: source-available](https://badgen.net/static/license/source-available/blue)](https://github.com/iWhatty/on-events/blob/main/LICENSE)
 [![stars](https://badgen.net/github/stars/iWhatty/on-events)](https://github.com/iWhatty/on-events)
 [![types](https://badgen.net/npm/types/on-events)](https://www.npmjs.com/package/on-events)
 
@@ -517,4 +518,7 @@ See the [contributor guide](https://github.com/iWhatty/on-events/blob/main/CONTR
 
 ## License
 
-Licensed under AGPL-3.0 with WATT3D Additional Terms. See [LICENSE](./LICENSE) and [ADDITIONAL_TERMS.md](./ADDITIONAL_TERMS.md). Commercial AI/model-training use requires compliance with those terms or a separate WATT3D license. © WATT3D.
+Source-available under the WATT3D Source License (AGPL-3.0 with Additional Terms).
+See [LICENSE](https://github.com/iWhatty/on-events/blob/main/LICENSE) and
+[ADDITIONAL_TERMS.md](https://github.com/iWhatty/on-events/blob/main/ADDITIONAL_TERMS.md)
+for the full terms. © WATT3D.
