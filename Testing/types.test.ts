@@ -1,6 +1,18 @@
 import { on, off, On, type Stop, type OnChain } from '../src/on-events.js'
 
 const button = document.createElement('button')
+// A consumer's custom event must not make a fluent API look like a Promise.
+declare global {
+  interface WindowEventMap {
+    then: CustomEvent<number>
+  }
+}
+On.event('then')(window, (event) => { const value: number = event.detail })
+const asyncGroup = async () => On.group()
+asyncGroup().then(group => group.stop())
+// @ts-expect-error The proxy reserves then for Promise resolution.
+On.then(window, () => {})
+
 const click: Stop = On.click(button, (event) => { const mouse: MouseEvent = event })
 const chain: OnChain = On.capture.passive
 chain.scroll(button, (event) => { const generic: Event = event })

@@ -295,7 +295,8 @@ panel.stop()
 
 You can return `On`, a group, or a modifier chain from an async function.
 The fluent API reserves `then` for Promise handling. Bind a custom event
-named `then` with `On.event('then')(target, handler)`.
+named `then` with `On.event('then')(target, handler)`. This keeps the
+event type you declare in `WindowEventMap` available to the handler.
 
 For custom or non-standard event names:
 

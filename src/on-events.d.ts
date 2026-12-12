@@ -80,7 +80,7 @@ interface ChainModifiers<Delegated extends boolean> {
 }
 
 export type OnEventMap<Delegated extends boolean = false> = {
-  [K in keyof DOMEventMap]:
+  [K in Exclude<keyof DOMEventMap, 'then'>]:
     EventBinder<DOMEventMap[K], Delegated>
 }
 
