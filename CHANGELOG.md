@@ -2,7 +2,7 @@
 
 What changed for people using the package, per release. Entries before 0.0.6 were reconstructed from git history.
 
-## Unreleased
+## 0.1.0 — 2026-12-12
 
 - **Behavior change.** Async functions can return `On`, groups and modifier chains. Replace `On.then(target, handler)` with `On.event('then')(target, handler)` for custom events named `then`.
 
