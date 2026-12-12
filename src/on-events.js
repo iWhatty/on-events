@@ -131,6 +131,9 @@ const makeOn = (flags = 0, scope) =>
 
       const k = String(prop)
 
+      // Promise resolution probes this property when async functions return a proxy.
+      if (k === 'then') return undefined
+
       // Modifier chaining accumulates flags and returns a fresh proxy.
       if (k === 'first' || k === 'once') return makeOn(flags | ONCE, scope)
       if (k === 'capture') return makeOn(flags | CAPTURE, scope)

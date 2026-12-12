@@ -125,6 +125,22 @@ for (const [entry, { on, off, On }] of [['source', source], ['minified', minifie
     })
   }
 
+  test(`${entry}: async returns preserve fluent APIs and explicit then events`, async () => {
+    const group = On.group()
+    const chain = group.capture
+    for (const api of [On, group, chain]) {
+      assert.equal(await (async () => api)(), api)
+    }
+
+    const target = new EventTarget()
+    let calls = 0
+    chain.event('then')(target, () => calls++)
+    target.dispatchEvent(new Event('then'))
+    assert.equal(calls, 1)
+    group.stop()
+    assert.equal(getEventListeners(target, 'then').length, 0)
+  })
+
   test(`${entry}: stopping a capture group preserves the other group`, () => {
     const target = new EventTarget()
     const capturing = On.group()

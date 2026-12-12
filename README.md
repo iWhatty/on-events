@@ -293,6 +293,10 @@ panel.stop()
 
 ### `On.event(type)`
 
+You can return `On`, a group, or a modifier chain from an async function.
+The fluent API reserves `then` for Promise handling. Bind a custom event
+named `then` with `On.event('then')(target, handler)`.
+
 For custom or non-standard event names:
 
 ```js
